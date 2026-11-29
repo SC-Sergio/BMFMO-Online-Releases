@@ -1,0 +1,61 @@
+BMFMO ONLINE 0.3.5 RC — GUÍA DE ACTUALIZACIONES
+================================================
+
+Las versiones nuevas se publican en el repositorio PÚBLICO de distribución:
+    https://github.com/SC-Sergio/BMFMO-Online-Releases
+No necesitas cuenta de GitHub, ni Git, ni Python, ni que el PC del propietario esté encendido.
+Tailscale solo hace falta para JUGAR, no para descargar actualizaciones.
+
+
+PARA LOS JUGADORES
+------------------
+PRIMERA INSTALACIÓN (una sola vez)
+1. Descarga BMFMO-Online-Setup-v0.3.5-rc.exe (te lo pasa el propietario o desde la página de releases).
+2. Instálalo (doble clic; no necesita administrador). Si tenías una versión anterior, se actualiza encima
+   y conserva tu configuración y tu copia del juego.
+   Windows puede mostrar «Windows protegió tu PC» (el instalador no tiene firma Authenticode):
+   comprueba que su SHA-256 coincide con SHA256SUMS-v0.3.5-rc.txt (PowerShell:
+   Get-FileHash .\BMFMO-Online-Setup-v0.3.5-rc.exe -Algorithm SHA256); entonces pulsa
+   «Más información» → «Ejecutar de todas formas».
+3. Abre BMFMO Online → selecciona TU copia legítima del juego (Biker Mice from Mars, edición USA).
+4. Instala Tailscale, inicia sesión y acepta la invitación a la red del propietario (pestaña Conexión).
+5. Crear sala (anfitrión) o Unirse a sala (IP 100.x.y.z del anfitrión).
+6. ¡A jugar!
+
+ACTUALIZACIONES POSTERIORES (desde el lanzador)
+1. Abre BMFMO Online.
+2. Si hay una versión nueva verás arriba «Nueva versión disponible: X» con «Actualizar ahora»,
+   «Ver novedades» y «Más tarde» (o entra en «Actualizaciones» → «Buscar actualizaciones»).
+3. Pulsa «Actualizar ahora» y confirma. La barra muestra la descarga. El lanzador comprueba la firma
+   del propietario, el tamaño y la huella SHA-256; si algo no coincide, lo descarta y NO ejecuta nada.
+4. Confirma «Instalar y reiniciar»: BMFMO Online se cierra, el instalador actualiza (unos segundos) y
+   el lanzador se vuelve a abrir mostrando la versión nueva. Tu configuración, controles, copia del
+   juego y diagnósticos se conservan.
+5. Vuelve a jugar. Todos debéis tener la MISMA versión: si la sala te rechaza por versión, el
+   lanzador te ofrece buscar actualizaciones.
+No se puede actualizar con una sala abierta o una carrera en curso: sal antes.
+Si no hay Internet o GitHub no responde, el lanzador funciona igual y lo vuelve a intentar más tarde.
+
+
+PARA EL PROPIETARIO (detalle en docs/RELEASE_DISTRIBUTION_GUIDE.md del repositorio privado)
+--------------------------------------------------------------------------------------------
+Clave de firma: %USERPROFILE%\.bmfmo-signing\bmfmo-release-1.key. HAZ UNA COPIA DE SEGURIDAD FUERA
+DE LÍNEA (USB o gestor de contraseñas). Sin ella no podrás publicar actualizaciones que los lanzadores
+ya instalados acepten. Nunca la subas a ningún sitio.
+
+Publicar una versión nueva (Claude Code / Codex lo hace por ti cuando lo autorices):
+  1. Subir el número de versión en src\bmfmo_online\__init__.py y las notas en packaging\NOTAS_DE_VERSION.txt
+  2. Construir:   python scripts\build_release.py
+  3. Ensayo:      python scripts\publish_release.py --version 0.3.6-rc --dry-run
+  4. Publicar:    python scripts\publish_release.py --version 0.3.6-rc
+     (o: powershell -File scripts\publicar.ps1 0.3.6-rc)
+  El script crea la release, sube y verifica los archivos SIN credenciales, y solo entonces actualiza el
+  canal que leen los lanzadores. Tus amigos verán el aviso la próxima vez que abran BMFMO Online.
+
+Retirar una versión defectuosa:
+  python scripts\publish_release.py --withdraw 0.3.6-rc
+  (la quita del canal y pasa la release a borrador). Quien ya la instaló no vuelve atrás solo: publica
+  una corrección con un número MAYOR (p. ej. 0.3.7-rc). Nunca se reutiliza un número.
+
+Recuperar una instalación anterior: ejecutar a mano el instalador de la versión anterior (las releases
+anteriores se conservan). Sustituye el programa y conserva los datos (%LOCALAPPDATA%\BMFMO-Online).

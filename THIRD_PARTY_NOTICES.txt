@@ -1,0 +1,59 @@
+BMFMO Online (Biker Mice from Mars Online) 0.3.5 RC — Avisos de terceros
+=====================================================
+
+Este instalador NO contiene ninguna ROM ni material del juego comercial (tampoco imágenes extraídas
+del juego: la galería local opcional se genera en el PC de cada usuario y se queda allí). Cada jugador debe aportar
+su propia copia legítima. Biker Mice from Mars es marca de sus respectivos titulares; este es un
+proyecto de aficionados, gratuito, no comercial y NO oficial, sin afiliación con ellos ni respaldo suyo.
+Distribución pública: https://github.com/SC-Sergio/BMFMO-Online-Releases (sin cobro de ningún tipo).
+
+1) RetroArch 1.22.2 (libretro) — GNU General Public License v3 (licenses/RetroArch-COPYING.txt)
+   Binarios oficiales: https://buildbot.libretro.com/stable/1.22.2/windows/x86_64/RetroArch.7z
+   SHA-256 del archivo descargado: b2139b1d0f9d4526dc6b5ce23cbb3efdc766096fa6f2c3df016818b486ac6372
+   Código fuente correspondiente: https://github.com/libretro/RetroArch/tree/v1.22.2
+   (archivo: https://github.com/libretro/RetroArch/archive/refs/tags/v1.22.2.tar.gz). Una copia exacta
+   (RetroArch-1.22.2-source.tar.gz, SHA-256 245ef18c8fa8fbd9fbb5eb25cf43e17c6aace2f95c1ed99873cbd794012bb232)
+   se publica junto a cada instalador en https://github.com/SC-Sergio/BMFMO-Online-Releases/releases
+   Se redistribuye sin modificar, con un subconjunto de archivos (sin assets, shaders ni bases de datos).
+   Las bibliotecas DLL incluidas en la distribución oficial de RetroArch (Qt5, FFmpeg, SDL2, etc.)
+   se redistribuyen tal como las publica libretro, bajo sus licencias respectivas (LGPL/GPL/zlib…);
+   sus fuentes están enlazadas desde el repositorio de RetroArch.
+
+2) Snes9x (núcleo libretro snes9x_libretro.dll) — licencia de Snes9x (licenses/Snes9x-LICENSE.txt)
+   Uso y distribución permitidos solo con fines NO comerciales y sin cobro, conservando el aviso.
+   Binario oficial: https://buildbot.libretro.com/stable/1.22.2/windows/x86_64/RetroArch_cores.7z
+   SHA-256 del archivo descargado: 86b871e11b9b4772ac644b40a38f2c8e9449da1f355eae7da08aa061148547b0
+   Código fuente: https://github.com/libretro/snes9x
+   Además se incluye runtime\cores3p\snes9x_bmfmo4_libretro.dll: el mismo Snes9x (commit 5a40cd5) con las
+   modificaciones de BMFMO Online para el modo de 3 jugadores. Los parches exactos y las instrucciones de
+   compilación están en sources\snes9x-bmfmo4\ y se distribuyen bajo la misma licencia de Snes9x
+   (también en el archivo BMFMO-Online-Licencias-y-Fuentes-v<versión>.zip de cada release).
+
+3) Python 3.12 runtime (empaquetado con PyInstaller) — PSF License (licenses/Python-LICENSE.txt)
+   PyInstaller: GPL 2.0 con excepción para el bootloader (permite distribuir programas empaquetados).
+   Tcl/Tk (interfaz clásica de respaldo) — licencia BSD-style de Tcl/Tk.
+
+3b) Qt 6.10 y PySide6 6.10.1 (Qt for Python) — GNU LGPL v3 (licenses/LGPL-3.0.txt; la LGPL se apoya en
+   la GPL v3 incluida en licenses/RetroArch-COPYING.txt). Se usan las bibliotecas oficiales publicadas en
+   PyPI (PySide6-Essentials) SIN modificar y enlazadas dinámicamente: los archivos Qt6*.dll y los módulos
+   PySide6 están como archivos independientes en la carpeta _internal y pueden reemplazarse por otra
+   versión compatible. Código fuente: https://code.qt.io/cgit/pyside/pyside-setup.git (etiqueta v6.10.1)
+   y https://download.qt.io/official_releases/qt/6.10/ .
+
+3c) Pillow 12.3 — licencia MIT-CMU (licenses/Pillow-LICENSE.txt).
+
+3d) Fuente Orbitron (The Orbitron Project Authors) — SIL Open Font License 1.1
+   (licenses/Orbitron-OFL.txt). Se distribuye sin modificar; «Orbitron» es nombre reservado.
+
+3e) Emblema, iconos, ilustraciones e interfaz «BMFMO ONLINE»: arte original de este proyecto
+   (vectores SVG generados por código), sin derivar del logotipo ni de los personajes del juego.
+
+4) Instalador creado con Inno Setup 6.7.4 (Jordan Russell / Pyrsys B.V.), licencia gratuita de Inno Setup.
+
+5) Tailscale NO se incluye. Se instala aparte desde https://tailscale.com/download/windows con la cuenta
+   de cada usuario. Este programa solo consulta su estado local.
+
+Si deseas una copia del código fuente de RetroArch o del núcleo Snes9x correspondiente a estos
+binarios y no puedes descargarla desde los enlaces anteriores, solicítala abriendo una incidencia en
+https://github.com/SC-Sergio/BMFMO-Online-Releases/issues ; se ofrecerá durante al menos tres años
+desde la distribución, sin cargo.
