@@ -1,0 +1,28 @@
+{
+  "format": "bmfmo-online-update-manifest",
+  "format_version": 1,
+  "product": "bmfmo-online",
+  "sequence": 1795936199,
+  "issued_at": "2026-11-29T07:09:59Z",
+  "releases": [
+    {
+      "version": "0.3.5-rc",
+      "channel": "rc",
+      "published_at": "2026-11-29T07:09:27Z",
+      "notes": "BIKER MICE FROM MARS ONLINE — 0.3.5 RC EXPERIMENTAL «ACTUALIZACIONES DESDE EL LANZADOR» (2026-11-29)\n0.3.5 RC EXPERIMENTAL — PENDIENTE DE VALIDACIÓN CON TRES EQUIPOS\n=================================================================\n\nNOVEDADES\n- Nueva sección «Actualizaciones» en el lanzador: versión instalada, última versión disponible, canal,\n  fecha, tamaño, notas de versión, «Buscar actualizaciones» y «Descargar e instalar» con barra de progreso.\n- Al abrir BMFMO Online se comprueba en segundo plano si hay una versión nueva (se puede desactivar) y,\n  si la hay, aparece arriba el aviso «Nueva versión disponible» con «Actualizar ahora», «Ver novedades»\n  y «Más tarde». Nunca descarga ni instala nada sin tu confirmación.\n- Las actualizaciones llegan desde el repositorio público de distribución\n  https://github.com/SC-Sergio/BMFMO-Online-Releases (no necesitas cuenta de GitHub ni Tailscale para\n  descargarlas; Tailscale sigue siendo necesario para jugar).\n- Seguridad: solo se instalan versiones descritas por un manifiesto firmado por el propietario (Ed25519)\n  y cuyo instalador coincide en tamaño y huella SHA-256. HTTPS con certificados verificados.\n- No se puede actualizar con una sala abierta o una carrera en curso. Tus preferencias, controles, copia\n  del juego y diagnósticos se conservan.\n- Si la sala rechaza a alguien por versión distinta, el lanzador ofrece buscar actualizaciones.\n\nEL JUEGO NO CAMBIA\n- Misma ROM parcheada (CRC32 FF5C4A04), mismo núcleo (1.63 5a40cd5-bmfmo4) y mismo protocolo que 0.3.4.\n  La sala sigue exigiendo que todos tengáis la MISMA versión: instalad todos la 0.3.5.\n\nLIMITACIONES CONOCIDAS\n- El instalador no tiene firma Authenticode: Windows SmartScreen puede avisar al instalarlo a mano.\n  (La firma del manifiesto protege las actualizaciones automáticas; no sustituye a Authenticode.)\n- NO probado entre tres computadores; 4 a 6 jugadores: no disponible.\n- Proyecto de aficionados, gratuito y NO oficial. No incluye el juego: cada jugador necesita su propia\n  copia legítima.\n",
+      "min_compatible_version": "0.3.4-rc",
+      "multiplayer_compat": "bmfmo-mp1/lobby1/p3-FF5C4A04/core-1.63 5a40cd5-bmfmo4",
+      "patch_id": "bmfmo_p3_421E_vsel_det_res_end_sv_menu_ses_camp_ui3_ssel_sshop_rfx_ind_anm_rdy_rr3_sf_hs",
+      "patch_crc32": "FF5C4A04",
+      "core_id": "1.63 5a40cd5-bmfmo4",
+      "lobby_protocol": 1,
+      "installer": {
+        "name": "BMFMO-Online-Setup-v0.3.5-rc.exe",
+        "url": "https://github.com/SC-Sergio/BMFMO-Online-Releases/releases/download/v0.3.5-rc/BMFMO-Online-Setup-v0.3.5-rc.exe",
+        "sha256": "231b48bf99843195aa54ea3518efb6dac176c99bd5281b7db93e9e48a8209e8e",
+        "size": 65863580
+      }
+    }
+  ],
+  "revoked": []
+}
