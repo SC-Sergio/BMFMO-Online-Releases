@@ -2,9 +2,27 @@
   "format": "bmfmo-online-update-manifest",
   "format_version": 1,
   "product": "bmfmo-online",
-  "sequence": 1795936199,
-  "issued_at": "2026-11-29T07:09:59Z",
+  "sequence": 1796018019,
+  "issued_at": "2026-11-30T05:53:39Z",
   "releases": [
+    {
+      "version": "0.3.6-rc",
+      "channel": "rc",
+      "published_at": "2026-11-30T05:53:08Z",
+      "notes": "BIKER MICE FROM MARS ONLINE — 0.3.6 RC EXPERIMENTAL «CADA UNO CONTROLA SU PROPIO CORREDOR» (2026-11-30)\n0.3.6 RC EXPERIMENTAL — PENDIENTE DE VALIDACIÓN CON TRES EQUIPOS\n=================================================================\n\nCORRIGE LA PRUEBA DEL 29-11 (P2 Y P3 CRUZADOS)\n- Causa encontrada: RetroArch daba el puesto de jugador 2/3 según QUIÉN ABRÍA ANTES el juego, no según el\n  puesto de la sala. Si P3 entraba primero, el mando de P2 movía a P3 y al revés (con la cámara del otro).\n- Ahora cada equipo pide a RetroArch EXACTAMENTE el mando de su puesto (P1, P2 o P3). El orden de entrada ya\n  no importa (probado con 3 RetroArch: P2 primero, P3 primero, a la vez, P2 tarde, reconexiones).\n- La sala COMPRUEBA antes de jugar que el juego de cada uno recibió su puesto («mando Netplay P2 ✓»). Si algo no\n  coincide, muestra «ERROR CRÍTICO — EL DISPOSITIVO ASIGNADO NO CORRESPONDE A TU PUESTO», cierra los tres\n  juegos solo y podéis volver a iniciar sin cerrar nada a mano.\n- El anfitrión abre su juego primero y los invitados entran cuando ya está escuchando (sin esperas fijas).\n- Un invitado que pierde la conexión puede pulsar «Reconectar mi juego» y vuelve con su mismo puesto.\n\nSIN PAUSAS NI REINICIOS ACCIDENTALES (MODO 3 JUGADORES)\n- El error «Netplay core reset out of order!» lo provoca un reinicio del juego del ANFITRIÓN. En RetroArch la\n  tecla H reiniciaba el juego, la I pasaba a espectador, R rebobinaba, F4 cargaba estados… sin avisar. En 3P\n  ahora solo quedan F1 (menú) y Esc (salir); el botón Guide/Home del mando ya no abre el menú.\n- Nadie puede pausar la partida de los tres (antes, abrir el menú pausaba a todos).\n\nCONTROLES\n- Nueva sección Controles mejorada: detectar mandos, elegir el tuyo, probar botones en tiempo real, asignar\n  botones del mando, stick izquierdo como cruceta, zona muerta, «Solo mando», «Solo teclado» o «Mando y\n  teclado» (los dos mueven a TU jugador). Tus controles anteriores se conservan.\n\nNOMBRES\n- «Nombre del jugador» en Jugar (2–20 caracteres). Tus amigos te ven así en la sala, en RetroArch\n  («P2 Psickerito») y en el indicador sobre el juego. Ya no aparecéis todos como «Jugador».\n- Los nombres DENTRO de las pantallas del juego (selector, tienda, resultados) todavía no: llegarán en una\n  versión posterior.\n\nDIAGNÓSTICO\n- El informe muestra tu puesto de sala frente al mando Netplay que recibiste, la cadena de entrada, tu mando y\n  perfil de botones, pausas/reinicios vistos y, en los invitados, la ruta Tailscale al anfitrión (directa o\n  DERP, RTT y jitter) y los puertos.\n\nEL JUEGO NO CAMBIA\n- Misma ROM parcheada (CRC32 FF5C4A04) y mismo núcleo (1.63 5a40cd5-bmfmo4) que 0.3.4/0.3.5. La sala exige la\n  MISMA versión a los tres: actualizad todos a 0.3.6 con «Actualizar ahora».\n\nLIMITACIONES CONOCIDAS\n- NO probado todavía entre tres computadores ni con vuestros mandos físicos (Xbox 360, 8BitDo): es lo que\n  hay que comprobar en la próxima prueba (ver GUIA_PRUEBA_TRES_EQUIPOS.txt).\n- El instalador no tiene firma Authenticode (SmartScreen puede avisar si lo instaláis a mano).\n- 4 a 6 jugadores: no disponible. Proyecto de aficionados, gratuito y NO oficial; no incluye el juego.\n",
+      "min_compatible_version": "0.3.4-rc",
+      "multiplayer_compat": "bmfmo-mp1/lobby2/p3-FF5C4A04/core-1.63 5a40cd5-bmfmo4",
+      "patch_id": "bmfmo_p3_421E_vsel_det_res_end_sv_menu_ses_camp_ui3_ssel_sshop_rfx_ind_anm_rdy_rr3_sf_hs",
+      "patch_crc32": "FF5C4A04",
+      "core_id": "1.63 5a40cd5-bmfmo4",
+      "lobby_protocol": 2,
+      "installer": {
+        "name": "BMFMO-Online-Setup-v0.3.6-rc.exe",
+        "url": "https://github.com/SC-Sergio/BMFMO-Online-Releases/releases/download/v0.3.6-rc/BMFMO-Online-Setup-v0.3.6-rc.exe",
+        "sha256": "00e261fb442e7b7c716c74734e95325d9daef8253ac52f3dd4bbec7c6e2768a4",
+        "size": 65896346
+      }
+    },
     {
       "version": "0.3.5-rc",
       "channel": "rc",
