@@ -2,9 +2,27 @@
   "format": "bmfmo-online-update-manifest",
   "format_version": 1,
   "product": "bmfmo-online",
-  "sequence": 1796018019,
-  "issued_at": "2026-11-30T05:53:39Z",
+  "sequence": 1796075514,
+  "issued_at": "2026-11-30T21:51:54Z",
   "releases": [
+    {
+      "version": "0.3.7-rc",
+      "channel": "rc",
+      "published_at": "2026-11-30T21:51:21Z",
+      "notes": "BIKER MICE FROM MARS ONLINE — 0.3.7 RC EXPERIMENTAL «MOTO RATONES ONLINE» (2026-11-30)\n0.3.7 RC EXPERIMENTAL — SOLO CAMBIA EL LANZADOR (EL JUEGO ES IGUAL A 0.3.6)\n==========================================================================\n\nNUEVO NOMBRE Y NUEVA IMAGEN: MOTO RATONES ONLINE\n- El lanzador se presenta ahora como «Moto Ratones Online»: logotipo nuevo (la rueda de moto con orejas de\n  ratón y el rayo), barra lateral, pantalla de carga, Acerca de, asistente y título de la ventana.\n- Portada renovada: «MOTO RATONES ONLINE» en grande, un planeta rojo de fondo, estelas de velocidad y una franja\n  de bandera a cuadros. Todo el arte es original del proyecto.\n- El programa sigue llamándose BMFMO-Online.exe por dentro y se instala en la misma carpeta: tu configuración,\n  tus controles, tu nombre y tu copia del juego se conservan.\n\nACTUALIZACIONES SIEMPRE A LA VISTA\n- En Inicio hay una tarjeta «Actualizaciones» con tu versión instalada, la última disponible, el estado\n  («Al día» o «¡Nueva versión!») y los botones «Buscar actualizaciones», «Actualizar ahora» y «Ver detalles».\n- Abajo en la barra lateral, un acceso fijo muestra tu versión y el estado («Al día» o «Actualizar a …»); la\n  entrada «Actualizaciones» del menú sigue en su sitio.\n- Si vienes de la 0.2.0: esa versión no tenía actualizador. Instala esta 0.3.7 una sola vez a mano; a partir de\n  aquí las nuevas versiones llegan con «Actualizar ahora».\n\nEL JUEGO NO CAMBIA\n- Misma ROM parcheada (CRC32 FF5C4A04), mismo núcleo (1.63 5a40cd5-bmfmo4), mismo Netplay y mismo protocolo de\n  sala que 0.3.6. La sala exige la MISMA versión a todos: actualizad todos a 0.3.7 con «Actualizar ahora».\n- Sigue pendiente la prueba real con tres computadores.\n",
+      "min_compatible_version": "0.3.4-rc",
+      "multiplayer_compat": "bmfmo-mp1/lobby2/p3-FF5C4A04/core-1.63 5a40cd5-bmfmo4",
+      "patch_id": "bmfmo_p3_421E_vsel_det_res_end_sv_menu_ses_camp_ui3_ssel_sshop_rfx_ind_anm_rdy_rr3_sf_hs",
+      "patch_crc32": "FF5C4A04",
+      "core_id": "1.63 5a40cd5-bmfmo4",
+      "lobby_protocol": 2,
+      "installer": {
+        "name": "BMFMO-Online-Setup-v0.3.7-rc.exe",
+        "url": "https://github.com/SC-Sergio/BMFMO-Online-Releases/releases/download/v0.3.7-rc/BMFMO-Online-Setup-v0.3.7-rc.exe",
+        "sha256": "db2d2a1023647c69edc886f300836b59a0183d6554ca397aa883e9f465b72a79",
+        "size": 65932318
+      }
+    },
     {
       "version": "0.3.6-rc",
       "channel": "rc",
